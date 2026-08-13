@@ -1,5 +1,13 @@
 # @digdir/designsystemet-web
 
+## 1.19.2
+
+### Patch Changes
+
+- **popover**: Won't resize overscroll on scroll while open ([#5175](https://github.com/digdir/designsystemet/pull/5175))
+
+- Update npm non-major dependencies ([#5174](https://github.com/digdir/designsystemet/pull/5174))
+
 ## 1.19.1
 
 ## 1.19.0

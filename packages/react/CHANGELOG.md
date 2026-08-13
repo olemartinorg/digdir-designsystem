@@ -1,5 +1,15 @@
 # Change Log
 
+## 1.19.2
+
+### Patch Changes
+
+- Update npm non-major dependencies ([#5174](https://github.com/digdir/designsystemet/pull/5174))
+
+- Updated dependencies [[`e55de64`](https://github.com/digdir/designsystemet/commit/e55de648117fc7f5b4b65e534e2a3191518c859d), [`262f229`](https://github.com/digdir/designsystemet/commit/262f2295e12e8a31d01a2a9acaca16cb3ed04da9)]:
+  - @digdir/designsystemet-web@1.19.2
+  - @digdir/designsystemet-types@1.19.2
+
 ## 1.19.1
 
 ### Patch Changes

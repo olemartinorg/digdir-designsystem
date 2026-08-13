@@ -1,5 +1,16 @@
 # Change Log
 
+## 1.19.2
+
+### Patch Changes
+
+- Reduce minimum required node version to `>=22.0.0`. ([#5165](https://github.com/digdir/designsystemet/pull/5165))
+
+- Update npm non-major dependencies ([#5174](https://github.com/digdir/designsystemet/pull/5174))
+
+- Updated dependencies []:
+  - @digdir/designsystemet-types@1.19.2
+
 ## 1.19.1
 
 ### Patch Changes
